@@ -1,0 +1,38 @@
+{
+  "id": "piquinho",
+  "publicada": "2026-12-01",
+  "instagram": "https://www.instagram.com/p/DgaOmHeAIr9/",
+  "carpeta_fotos": "E:\\COPIA DE TODO\\Iván\\Fotos\\Rutas\\2026\\Piquinho (7,39kms, 1075m+)",
+  "portada": {
+    "foto": "PXL_20260505_113355451.jpg", "top": 1.0,
+    "lugar": "ISLA DE PICO · AZORES",
+    "titulo": "PIQUINHO",
+    "subtitulo": "2.351 m · El techo de Portugal"
+  },
+  "fotos": [
+    {"foto": "PXL_20260505_083851785.jpg", "top": 1.0, "rotulo": "Salida: Casa da Montanha (1.230 m)"},
+    {"foto": "PXL_20260505_103938444.jpg", "top": 0.5, "rotulo": "47 hitos marcan la subida"},
+    {"foto": "PXL_20260505_130635517.jpg", "top": 0.4, "rotulo": "Arriba, las nubes se desbordan"},
+    {"foto": "PXL_20260505_135928653.jpg", "top": 0.3, "rotulo": "Hito 46. Al fondo, el Piquinho"},
+    {"foto": "PXL_20260505_130501339.jpg", "top": 1.0, "rotulo": "Cima: 2.351 m", "pos": "tl"},
+    {"foto": "PXL_20260505_170406610.jpg", "top": 0.6, "rotulo": "Bajando, con Faial al fondo"}
+  ],
+  "ficha": {
+    "fondo": "PXL_20260505_110512930.jpg",
+    "subtitulo": "Piquinho · Isla de Pico (Azores)",
+    "datos": [
+      ["DISTANCIA", "7,4 km", "ida y vuelta"],
+      ["DESNIVEL +", "1.075 m", null],
+      ["ALTITUD MÁX.", "2.351 m", null],
+      ["DIFICULTAD", "Difícil", null],
+      ["TIEMPO TOTAL", "8 h 20 min", "con paradas"],
+      ["SALIDA", "Casa da Montanha", "1.230 m"]
+    ],
+    "perfil": {"wikiloc_id": "262903982", "etiqueta_cima": "Piquinho", "inicio": "1.230 m", "fin": "1.230 m"},
+    "antes_de_ir": [
+      "Registro obligatorio, tasa y GPS en la Casa da Montanha",
+      "Botas con buen agarre, cortavientos y 2 L de agua"
+    ],
+    "track": "https://loc.wiki/t/262903982"
+  }
+}
