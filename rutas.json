@@ -1,0 +1,16 @@
+[
+  {
+    "id": "piquinho",
+    "nombre": "Piquinho",
+    "lema": "Techo de Portugal",
+    "lugar": "Isla de Pico, Azores (Portugal)",
+    "fecha_ruta": "Mayo de 2026",
+    "km": "7,4 km",
+    "desnivel": "+1.075 m",
+    "dificultad": "Difícil",
+    "track": "https://loc.wiki/t/262903982",
+    "instagram": "https://www.instagram.com/p/DgaOmHeAIr9/",
+    "imagen": "img/piquinho.jpg",
+    "alt": "Iván con bastones sobre un mar de nubes, cerca de la cima del Piquinho"
+  }
+]
