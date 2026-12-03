@@ -1,5 +1,19 @@
 [
   {
+    "id": "tre-cime",
+    "nombre": "Tres Cimas de Lavaredo",
+    "lema": "La vuelta a un icono de los Dolomitas",
+    "lugar": "Dolomitas (Italia)",
+    "fecha_ruta": "Agosto de 2023",
+    "km": "12,3 km",
+    "desnivel": "+590 m",
+    "dificultad": "Moderada",
+    "track": "https://loc.wiki/t/143759886",
+    "instagram": "https://www.instagram.com/p/DgewGwZgJ64/",
+    "imagen": "img/tre-cime.jpg",
+    "alt": "Iván con bastones en el sendero, delante de las Tres Cimas de Lavaredo"
+  },
+  {
     "id": "piquinho",
     "nombre": "Piquinho",
     "lema": "Techo de Portugal",

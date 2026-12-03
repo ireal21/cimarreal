@@ -1,0 +1,115 @@
+{
+  "id": "tre-cime",
+  "publicada": "2026-12-03",
+  "instagram": "https://www.instagram.com/p/DgewGwZgJ64/",
+  "carpeta_fotos": "Movistar Cloud (fotos del 14-ago-2023): 8 de WhatsApp + 3 del móvil de Iván",
+  "portada": {
+    "foto": "IMG-20230814-WA0433.jpg",
+    "top": 0.5,
+    "lugar": "DOLOMITI · ITALIA",
+    "titulo": "TRE CIME",
+    "tam_titulo": 220,
+    "subtitulo": "Giro delle Tre Cime · 12 km"
+  },
+  "fotos": [
+    {
+      "foto": "IMG-20230814-WA0316.jpg",
+      "top": 0.5,
+      "rotulo": "Dolomitas hasta el horizonte"
+    },
+    {
+      "foto": "IMG_20230814_155931.jpg",
+      "top": 0.5,
+      "rotulo": "Monumento a los caídos en mitad del camino"
+    },
+    {
+      "foto": "IMG_20230814_123044.jpg",
+      "top": 0.5,
+      "rotulo": "La cara norte, la gran postal"
+    },
+    {
+      "foto": "IMG_20230814_140030.jpg",
+      "top": 0.5,
+      "left": 0.4,
+      "rotulo": "Rifugio Locatelli y Monte Paterno"
+    },
+    {
+      "foto": "IMG-20230814-WA0310.jpg",
+      "top": 0.5,
+      "rotulo": "Entre el Monte Paterno y las Tres Cimas"
+    },
+    {
+      "foto": "IMG-20230814-WA0332.jpg",
+      "top": 0.5,
+      "rotulo": "El Locatelli, visto desde arriba"
+    },
+    {
+      "foto": "IMG-20230814-WA0356.jpg",
+      "top": 0.5,
+      "rotulo": "Frente a los Cadini di Misurina"
+    },
+    {
+      "foto": "IMG-20230814-WA0382.jpg",
+      "top": 0.5,
+      "rotulo": "Lago di Misurina, al bajar"
+    }
+  ],
+  "ficha": {
+    "fondo": "IMG-20230814-WA0370.jpg",
+    "subtitulo": "Tres Cimas de Lavaredo · Dolomitas (Italia)",
+    "datos": [
+      [
+        "DISTANCIA",
+        "12,3 km",
+        "circular"
+      ],
+      [
+        "DESNIVEL +",
+        "590 m",
+        null
+      ],
+      [
+        "ALTITUD MÁX.",
+        "2.480 m",
+        null
+      ],
+      [
+        "DIFICULTAD",
+        "Moderada",
+        null
+      ],
+      [
+        "TIEMPO TOTAL",
+        "5 h 20 min",
+        "con paradas"
+      ],
+      [
+        "SALIDA",
+        "Rifugio Auronzo",
+        "2.333 m"
+      ]
+    ],
+    "perfil": {
+      "wikiloc_id": "143759886",
+      "etiqueta_cima": "2.480 m",
+      "inicio": "Rif. Auronzo",
+      "fin": "Rif. Auronzo"
+    },
+    "antes_de_ir": [
+      "Carretera de peaje con reserva online (40 €)",
+      "Abierta de finales de mayo a octubre. Madruga"
+    ],
+    "track": "https://loc.wiki/t/143759886"
+  },
+  "ubicacion": "Tre Cime di Lavaredo",
+  "fotos_origen": {
+    "809": "IMG-20230814-WA0433.jpg",
+    "437": "IMG-20230814-WA0316.jpg",
+    "088": "IMG_20230814_155931.jpg",
+    "415": "IMG-20230814-WA0310.jpg",
+    "495": "IMG-20230814-WA0332.jpg",
+    "624": "IMG-20230814-WA0356.jpg",
+    "722": "IMG-20230814-WA0382.jpg",
+    "672": "IMG-20230814-WA0370.jpg"
+  }
+}

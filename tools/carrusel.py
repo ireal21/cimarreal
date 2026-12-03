@@ -92,7 +92,7 @@ def main():
 
     # 1. Portada
     p = cfg["portada"]
-    im = load(a.fotos, p["foto"], top=p.get("top", 0.5)).convert("RGBA")
+    im = load(a.fotos, p["foto"], top=p.get("top", 0.5), left=p.get("left", 0.5)).convert("RGBA")
     gradient(im, 0, 560, 150, 0); gradient(im, H - 220, H, 0, 120)
     shadow_text(im, (W / 2, 96), p["lugar"], inter("SemiBold", 32), spacing=6, center=True)
     shadow_text(im, (W / 2, 140), p["titulo"], anton(p.get("tam_titulo", 220)), spacing=4, center=True, blur=14, alpha=170)
@@ -104,7 +104,7 @@ def main():
     # 2..N. Fotos con rótulo
     n = 2
     for ph in cfg["fotos"]:
-        im = load(a.fotos, ph["foto"], top=ph.get("top", 0.5)).convert("RGBA")
+        im = load(a.fotos, ph["foto"], top=ph.get("top", 0.5), left=ph.get("left", 0.5)).convert("RGBA")
         pos = ph.get("pos", "bl")
         if pos == "tl": gradient(im, 0, 260, 90, 0)
         else: gradient(im, H - 260, H, 0, 90)
