@@ -1,5 +1,19 @@
 [
   {
+    "id": "trilho-mouro",
+    "nombre": "Trilho do Rio Mouro (PR11)",
+    "lema": "Calzadas, puentes y cascadas en el valle del Mouro",
+    "lugar": "Melgaço (Portugal)",
+    "fecha_ruta": "Diciembre de 2026",
+    "km": "16,5 km",
+    "desnivel": "+578 m",
+    "dificultad": "Moderada",
+    "track": "https://loc.wiki/t/299789247",
+    "instagram": "https://www.instagram.com/p/Dgp6GnigBQT/",
+    "imagen": "img/trilho-mouro.jpg",
+    "alt": "Senderista de espaldas por una calzada de piedra con el valle del Mouro al fondo"
+  },
+  {
     "id": "tre-cime",
     "nombre": "Tres Cimas de Lavaredo",
     "lema": "La vuelta a un icono de los Dolomitas",
