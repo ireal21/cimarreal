@@ -1,0 +1,167 @@
+{
+  "id": "trilho-mouro",
+  "carpeta_fotos": "Movistar Cloud (fotos del 6-dic-2026, Pixel 8 Pro) + foto de Iván enviada por chat",
+  "portada": {
+    "foto": "788_PXL_20261206_103125080.jpg",
+    "top": 0.5,
+    "lugar": "MELGAÇO · PORTUGAL",
+    "titulo": "PR11 · RIO MOURO",
+    "tam_titulo": 140,
+    "subtitulo": "Circular desde Cousso · 16,5 km"
+  },
+  "fotos": [
+    {
+      "foto": "246_PXL_20261206_105113530.jpg",
+      "top": 0.5,
+      "rotulo": "Las aguas limpias del río Mouro"
+    },
+    {
+      "foto": "211_PXL_20261206_103831954.jpg",
+      "top": 0.5,
+      "rotulo": "Caminos entre muros de musgo"
+    },
+    {
+      "foto": "274_PXL_20261206_110959667.jpg",
+      "top": 0.5,
+      "rotulo": "Puente colgante sobre el Mouro"
+    },
+    {
+      "foto": "ivan-mirador.jpg",
+      "top": 0.5,
+      "rotulo": "Asomado al valle del Mouro"
+    },
+    {
+      "foto": "882_PXL_20261206_130858892.jpg",
+      "top": 0.5,
+      "rotulo": "Iglesia de Parada do Monte"
+    },
+    {
+      "foto": "409_PXL_20261206_141534377.jpg",
+      "top": 0.5,
+      "rotulo": "Losas de granito sobre el valle"
+    },
+    {
+      "foto": "865_PXL_20261206_140928109.jpg",
+      "top": 0.5,
+      "rotulo": "Ermita de la Virgen de la Vista"
+    },
+    {
+      "foto": "099_PXL_20261206_141959877.jpg",
+      "top": 0.5,
+      "rotulo": "Pasarelas de madera del Mouro"
+    },
+    {
+      "foto": "940_PXL_20261206_142112394.jpg",
+      "top": 0.5,
+      "rotulo": "Cascada en el valle del Mouro"
+    }
+  ],
+  "ficha": {
+    "fondo": "ivan-mirador.jpg",
+    "subtitulo": "Trilho do Rio Mouro (PR11) · Melgaço (Portugal)",
+    "datos": [
+      [
+        "DISTANCIA",
+        "16,5 km",
+        "circular"
+      ],
+      [
+        "DESNIVEL +",
+        "578 m",
+        null
+      ],
+      [
+        "ALTITUD MÁX.",
+        "590 m",
+        null
+      ],
+      [
+        "DIFICULTAD",
+        "Moderada",
+        null
+      ],
+      [
+        "TIEMPO TOTAL",
+        "5 h 10 min",
+        "con paradas"
+      ],
+      [
+        "SALIDA",
+        "Igreja de Cousso",
+        "Melgaço"
+      ]
+    ],
+    "perfil": {
+      "wikiloc_id": "299789247",
+      "etiqueta_cima": "590 m",
+      "inicio": "Cousso",
+      "fin": "Cousso"
+    },
+    "antes_de_ir": [
+      "Sigue las marcas del PR11 (oficial: 18,4 km)",
+      "Evítala con niebla, nieve o riesgo de incendio"
+    ],
+    "track": "https://loc.wiki/t/299789247"
+  },
+  "ubicacion": "Melgaço",
+  "fotos_origen": {
+    "788": "788_PXL_20261206_103125080.jpg",
+    "211": "211_PXL_20261206_103831954.jpg",
+    "246": "246_PXL_20261206_105113530.jpg",
+    "274": "274_PXL_20261206_110959667.jpg",
+    "882": "882_PXL_20261206_130858892.jpg",
+    "535": "535_PXL_20261206_140007503.jpg",
+    "865": "865_PXL_20261206_140928109.jpg",
+    "chat": "ivan-mirador.jpg",
+    "409": "409_PXL_20261206_141534377.jpg",
+    "099": "099_PXL_20261206_141959877.jpg",
+    "940": "940_PXL_20261206_142112394.jpg"
+  },
+  "mapa": {
+    "z": 15,
+    "x0": 4000556,
+    "y0": 3111487,
+    "banda_sup": 240,
+    "banda_inf": 330,
+    "subtitulo": "16,5 km circular · +578 m · 5 h 10 min con paradas",
+    "puntos": [
+      {
+        "n": "S",
+        "texto": "Salida y llegada",
+        "lat": 42.059383,
+        "lon": -8.299542
+      },
+      {
+        "n": "1",
+        "texto": "Puente colgante",
+        "lat": 42.05159,
+        "lon": -8.2948
+      },
+      {
+        "n": "2",
+        "texto": "Parada do Monte",
+        "lat": 42.04286,
+        "lon": -8.26663
+      },
+      {
+        "n": "3",
+        "texto": "Ermita, pasarelas y cascada",
+        "lat": 42.0527,
+        "lon": -8.2672
+      }
+    ],
+    "fuente": "wikiloc",
+    "base": "wikiloc-mapa.png",
+    "credito": "Mapa: Wikiloc · Apple Maps",
+    "puntos_paso": [
+      "Igreja de Cousso (salida)",
+      "Ponte de Ferro do rio Mouro",
+      "Ponte suspensa",
+      "Igreja de Parada do Monte",
+      "Alminhas de São Jerónimo",
+      "Capela da Senhora da Vista",
+      "Ponte da Senhora da Vista",
+      "Capela da Sra. da Boa Morte"
+    ]
+  }
+}
