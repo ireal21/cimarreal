@@ -1,0 +1,123 @@
+{
+  "id": "horcados-rojos",
+  "carpeta_fotos": "Movistar Cloud (fotos del 26-sep-2026: Pixel 8 Pro + WhatsApp de su pareja)",
+  "portada": {
+    "foto": "513_IMG-20260926-WA0253.jpg",
+    "top": 0.5,
+    "lugar": "PICOS DE EUROPA · CANTABRIA",
+    "titulo": "HORCADOS ROJOS",
+    "tam_titulo": 150,
+    "subtitulo": "PR-PNPE 23 · desde El Cable · 14 km"
+  },
+  "fotos": [
+    {
+      "foto": "537_PXL_20260926_073208687.jpg",
+      "top": 0.5,
+      "rotulo": "Mirador de El Cable, sobre el mar de nubes"
+    },
+    {
+      "foto": "502_IMG-20260926-WA0239.jpg",
+      "top": 0.5,
+      "rotulo": "Subiendo hacia la Horcadina de Covarrobres"
+    },
+    {
+      "foto": "731_PXL_20260926_111532721.jpg",
+      "top": 0.5,
+      "rotulo": "Entre los Horcados Rojos y la Cabaña Verónica"
+    },
+    {
+      "foto": "449_IMG-20260926-WA0192.jpg",
+      "top": 0.5,
+      "rotulo": "Canchales hacia el collado de Horcados Rojos"
+    },
+    {
+      "foto": "691_PXL_20260926_101743708.jpg",
+      "top": 0.5,
+      "rotulo": "Vistas desde los Horcados Rojos (2.503 m)"
+    },
+    {
+      "foto": "399_IMG-20260926-WA0162.jpg",
+      "top": 0.5,
+      "rotulo": "En lo alto del Macizo Central"
+    },
+    {
+      "foto": "720_PXL_20260926_104707682.jpg",
+      "top": 0.5,
+      "rotulo": "Un rebeco en la bajada"
+    },
+    {
+      "foto": "480_IMG-20260926-WA0217.jpg",
+      "top": 0.5,
+      "rotulo": "Entre paredes de caliza"
+    },
+    {
+      "foto": "755_difuminada.jpg",
+      "top": 0.5,
+      "rotulo": "Cabaña Verónica, a 2.325 m"
+    }
+  ],
+  "ficha": {
+    "fondo": "790_PXL_20260926_134321160.jpg",
+    "subtitulo": "Horcados Rojos y Cabaña Verónica · Picos de Europa",
+    "datos": [
+      [
+        "DISTANCIA",
+        "14 km",
+        "ida y vuelta"
+      ],
+      [
+        "DESNIVEL +",
+        "722 m",
+        null
+      ],
+      [
+        "ALTITUD MÁX.",
+        "2.503 m",
+        "Horcados Rojos"
+      ],
+      [
+        "DIFICULTAD",
+        "Moderada",
+        null
+      ],
+      [
+        "TIEMPO TOTAL",
+        "5 h 30 min",
+        "con paradas"
+      ],
+      [
+        "SALIDA",
+        "El Cable",
+        "1.823 m"
+      ]
+    ],
+    "perfil": {
+      "wikiloc_id": "287967781",
+      "etiqueta_cima": "2.503 m",
+      "inicio": "El Cable",
+      "fin": "El Cable"
+    },
+    "antes_de_ir": [
+      "Compra el teleférico con antelación en temporada alta",
+      "Alta montaña: botas, y cuidado con nieve o niebla"
+    ],
+    "track": "https://loc.wiki/t/287967781"
+  },
+  "mapa": {
+    "fuente": "wikiloc",
+    "base": "wikiloc-mapa.png",
+    "banda_sup": 240,
+    "banda_inf": 330,
+    "credito": "Mapa: Wikiloc · Apple Maps",
+    "subtitulo": "14 km ida y vuelta · +722 m · 5 h 30 min con paradas",
+    "puntos_paso": [
+      "Mirador de El Cable (salida)",
+      "Horcadina de Covarrobres",
+      "Collado de Horcados Rojos",
+      "Torre de los Horcados Rojos (2.503 m)",
+      "Paso de montaña",
+      "Cabaña Verónica (2.325 m)"
+    ]
+  },
+  "ubicacion": "Horcados Rojos"
+}
