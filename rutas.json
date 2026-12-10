@@ -1,5 +1,19 @@
 [
   {
+    "id": "horcados-rojos",
+    "nombre": "Horcados Rojos y Cabaña Verónica",
+    "lema": "Alta montaña en el Macizo Central desde el teleférico de Fuente Dé",
+    "lugar": "Picos de Europa (Cantabria)",
+    "fecha_ruta": "Septiembre de 2026",
+    "km": "14 km",
+    "desnivel": "+722 m",
+    "dificultad": "Moderada",
+    "track": "https://loc.wiki/t/287967781",
+    "instagram": "https://www.instagram.com/p/Dgx20ZAgKXP/",
+    "imagen": "img/horcados-rojos.jpg",
+    "alt": "Senderista sentado en una roca con las cumbres de los Picos de Europa detrás"
+  },
+  {
     "id": "trilho-mouro",
     "nombre": "Trilho do Rio Mouro (PR11)",
     "lema": "Calzadas, puentes y cascadas en el valle del Mouro",
